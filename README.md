@@ -39,14 +39,17 @@ When you select a component, you'll also be able to see the hooks and props in e
 
 When examining a component, you can click on the eye icon in the top right to quickly view the matching rendered DOM element: 
 
+[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/matching-dom.png" alt="matching dom icon">
 
 For additional information, you can also log the component data to the console by clicking the bug icon: 
 
+[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/bug-icon.png" alt="bug icon">
 
 Select the console tab to view the component data: 
 
+[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/bug-console.png" alt="logged component data">
 
 Finally, you can easily view the source code for the component by selecting the bracket icon: 
@@ -65,7 +68,7 @@ You can learn more about how to profile components [here](https://legacy.reactjs
 
 When debugging React, both props and state often serve as clues (the React docs call them breadcrumbs) that help us trace the source of a problem. 
 
-From the React Documentation outlining the teams design principles, they have this to say about how the DevTools were designed: 
+From the [React Documentation](https://legacy.reactjs.org/docs/design-principles.html#developer-experience) outlining the teams design principles, they have this to say about how the DevTools were designed: 
 
 > "If you see something wrong on the screen, you can open React DevTools, find the component responsible for rendering, and then see if the props and state are correct. If they are, you know that the problem is in the component’s `render()` function, or some function that is called by `render()`. The problem is isolated.
 >
@@ -75,8 +78,8 @@ From the React Documentation outlining the teams design principles, they have th
 >
 > This ability to trace any UI to the data that produced it in the form of current props and state is very important to React. It is an explicit design goal that state is not “trapped” in closures and combinators, and is available to React directly."
 
-You'll most frequently turn to the React Dev Tools to preform the following actions: 
+As you build and debug React apps, you'll most frequently turn to the React Dev Tools to preform the following actions: 
 
 - Check what props a component is receiving.
-- Check which components re-render when stuff happens.
+- Check which components re-render when changes happen.
 - Visualize and explore the rendered component tree.
