@@ -4,7 +4,7 @@
 
 The default browser tools **can** display the HTML markup rendered by React, but crucially they will not give you insight into React specifics like component hierarchy, props, or state. 
 
-<img src="./assets/originals/rendered-html.png" alt=""rendered HTML">
+<img src="./assets/originals/rendered-html.png" alt=""rendered HTML" />
 A React app, viewed through the regular Chrome Developer Tools.
 
 Fortunately, React has its own suite of Developer Tools which can be used to inspect React components, edit props and state, and generally debug with greater visibility. 
