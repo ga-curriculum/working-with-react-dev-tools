@@ -22,7 +22,7 @@ Note: This guide will work with Google Chrome's DevTools.
 
 Right-click anywhere on a React webpage: Choose "Inspect" from the menu that pops up to open the DevTools panel. You should see two additional tabs - Components and Profiler. 
 
-[tktk Hunter SS]
+<img src="./assets/originals/dropdown.png" alt="react devtools dropdown">
 
 ### Components
 
