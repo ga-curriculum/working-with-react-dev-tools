@@ -4,7 +4,10 @@
 
 The default browser tools **can** display the HTML markup rendered by React, but crucially they will not give you insight into React specifics like component hierarchy, props, or state. 
 
-Fortunately, React has its own suite of Developer Tools can be used to inspect React components, edit props and state, and generally debug with greater visibility. 
+<img src="./assets/originals/rendered-html.png" alt=""rendered HTML">
+A React app, viewed through the regular Chrome Developer Tools.
+
+Fortunately, React has its own suite of Developer Tools which can be used to inspect React components, edit props and state, and generally debug with greater visibility. 
 
 ## Installing React DevTools
 
@@ -28,23 +31,52 @@ Right-click anywhere on a React webpage: Choose "Inspect" from the menu that pop
 
 The components tab displays a tree view of the components in your application. 
 
-When you select a component, you'll be able to see the hooks and props in each component.
+<img src="./assets/originals/component-hierarchy.png" alt="component hierarchy">
 
-You can also edit props and state, which will be reflected in real-time in the UI. 
+When you select a component, you'll also be able to see the hooks and props in each component.
 
+<img src="./assets/originals/props-hooks.png" alt="props and hooks">
+
+When examining a component, you can click on the eye icon in the top right to quickly view the matching rendered DOM element: 
+
+<img src="./assets/originals/matching-dom.png" alt="matching dom icon">
+
+For additional information, you can also log the component data to the console by clicking the bug icon: 
+
+<img src="./assets/originals/bug-icon.png" alt="bug icon">
+
+Select the console tab to view the component data: 
+
+<img src="./assets/originals/bug-console.png" alt="logged component data">
+
+Finally, you can easily view the source code for the component by selecting the bracket icon: 
+
+<img src="./assets/originals/bracket-icon.png" alt="bracket icon">
 
 
 ### Profiler
 
-The Profiler tab allows you to analyze the runtime performance of your applications and identify costly re-renders or performance bottlenecks. From there, you can import and export recorded performance sections and see how long a component renders or why it re-renders.
+The Profiler tab helps you analyze the runtime performance of your applications as well as find and identify performance issues in your App. 
+
+You can learn more about how to profile components [here](https://legacy.reactjs.org/blog/2018/09/10/introducing-the-react-profiler.html)
 
 
 ## Using React Dev Tools
 
-The following
+When debugging React, both props and state often serve as clues (the React docs call them breadcrumbs) that help us trace the source of a problem. 
 
-[tktk rewrite]
-- Check what props a component is receiving
-- Change prop values to check variants of components
-- Check which components re-render when stuff happens
-- Visualize and explore the rendered component tree 
+From the React Documentation outlining the teams design principles, they have this to say about how the DevTools were designed: 
+
+> "If you see something wrong on the screen, you can open React DevTools, find the component responsible for rendering, and then see if the props and state are correct. If they are, you know that the problem is in the component’s `render()` function, or some function that is called by `render()`. The problem is isolated.
+>
+> If the state is wrong, you know that the problem is caused by one of the `setState()` calls in this file. This, too, is relatively simple to locate and fix because usually there are only a few `setState()` calls in a single file.
+>
+> If the props are wrong, you can traverse the tree up in the inspector, looking for the component that first “poisoned the well” by passing bad props down.
+>
+> This ability to trace any UI to the data that produced it in the form of current props and state is very important to React. It is an explicit design goal that state is not “trapped” in closures and combinators, and is available to React directly."
+
+You'll most frequently turn to the React Dev Tools to preform the following actions: 
+
+- Check what props a component is receiving.
+- Check which components re-render when stuff happens.
+- Visualize and explore the rendered component tree.
