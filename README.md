@@ -39,17 +39,14 @@ When you select a component, you'll also be able to see the hooks and props in e
 
 When examining a component, you can click on the eye icon in the top right to quickly view the matching rendered DOM element: 
 
-[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/matching-dom.png" alt="matching dom icon">
 
 For additional information, you can also log the component data to the console by clicking the bug icon: 
 
-[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/bug-icon.png" alt="bug icon">
 
 Select the console tab to view the component data: 
 
-[tktk Hunter add highlight border for icon]
 <img src="./assets/originals/bug-console.png" alt="logged component data">
 
 Finally, you can easily view the source code for the component by selecting the bracket icon: 
