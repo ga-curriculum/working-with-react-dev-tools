@@ -1,4 +1,4 @@
-# Working with React DevTools
+# ![React DevTools](./assets/hero.png)
 
 [Browser development tools](https://git.generalassemb.ly/modular-curriculum-all-courses/working-with-dev-tools/blob/main/README.md) are an excellent way to debug HTML, CSS, and JavaScript code. 
 
