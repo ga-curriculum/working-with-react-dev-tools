@@ -1,6 +1,6 @@
 # ![React DevTools](./assets/hero.png)
 
-[Browser development tools](https://git.generalassemb.ly/modular-curriculum-all-courses/working-with-dev-tools/blob/main/README.md) are an excellent way to debug HTML, CSS, and JavaScript code. 
+Browser development tools are an excellent way to debug HTML, CSS, and JavaScript code. 
 
 The default browser tools **can** display the HTML markup rendered by React, but crucially they will not give you insight into React specifics like component hierarchy, props, or state. 
 
